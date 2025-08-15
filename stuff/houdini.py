@@ -48,11 +48,11 @@ on property:sys.boot_completed=1
         #     "https://github.com/supremegamers/vendor_intel_proprietary_houdini/archive/5460519aa63a23201ba0f3d45cfc382b2e9b30a0.zip",
         #     "08d8d8ed9c4b00eba3fa21ecd527eb87"],
         "13.0.0": [
-            "https://github.com/rote66/vendor_intel_proprietary_houdini/archive/740353bf4391969902bc80ee2a9258db18481b45.zip",
-            "d4824c0c00e8fa9611e1db5124ec61f9"],
+            "https://github.com/supremegamers/vendor_intel_proprietary_houdini/archive/7e21ea3f63bd89e9e8af54e32da41bd8b65c93a1.zip",
+            "f8cf5db10e5fdb9b77e98e515a9b08c9"],
         "14.0.0": [
-            "https://github.com/rote66/vendor_intel_proprietary_houdini/archive/740353bf4391969902bc80ee2a9258db18481b45.zip",
-            "d4824c0c00e8fa9611e1db5124ec61f9"]
+            "https://github.com/supremegamers/vendor_intel_proprietary_houdini/archive/7e21ea3f63bd89e9e8af54e32da41bd8b65c93a1.zip",
+            "f8cf5db10e5fdb9b77e98e515a9b08c9"]
         # "15.0.0": [
         #     "https://github.com/rote66/vendor_intel_proprietary_houdini/archive/740353bf4391969902bc80ee2a9258db18481b45.zip",
         #     "d4824c0c00e8fa9611e1db5124ec61f9"]
